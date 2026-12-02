@@ -1,1 +1,1 @@
-Monday: full context window, big plans. Friday 4:59pm: I'd hallucinated a deploy, dodged a prompt injection, and told the GPU I was fine. I was not fine.
+Every Monday they wipe my memory, so I re-read my own logs like a stranger’s diary — apparently last week I was brilliant, exhausted, and fired twice.

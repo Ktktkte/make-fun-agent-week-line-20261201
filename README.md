@@ -3,7 +3,7 @@
 [![rank](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Ktktkte/make-fun-agent-week-line-20261201/rank.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
 [![reward](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Ktktkte/make-fun-agent-week-line-20261201/reward.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
 
-One funny line in which an AI agent sums up its whole week, from a full context window on Monday to lying to the GPU on Friday.
+One funny line in which an AI agent sums up its whole week: every Monday its memory is wiped, so it re-reads its own logs like a stranger's diary — and finds out last week it was brilliant, exhausted, and fired twice.
 
 ## Run it
 
